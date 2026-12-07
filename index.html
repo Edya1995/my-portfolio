@@ -15,62 +15,63 @@
 </head>
 <body>
   <!-- Header -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="logo" href="#home" aria-label="Eduard Ekzarkho — Home">
-        Eduard <span>Ekzarkho</span>
+  <header class="header">
+    <div class="container header__container">
+      <a class="header__logo" href="#home">
+        Eduard<span class="header__logo-accent"> Ekzarkho</span>
       </a>
 
-      <nav class="main-nav" aria-label="Main navigation">
-        <a class="nav-link active" href="#home">Home</a>
-        <a class="nav-link" href="#about">About</a>
-        <a class="nav-link" href="#projects">Projects</a>
-        <a class="nav-link" href="#experience">Experience</a>
-        <a class="nav-link" href="#skills">Skills</a>
-        <a class="nav-link" href="#contact">Contact</a>
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li class="header__nav-item">
+            <a class="header__nav-text" href="#home">Home</a>
+          </li>
+          <li class="header__nav-item">
+            <a class="header__nav-text" href="#about">About</a>
+          </li>
+          <li class="header__nav-item">
+            <a class="header__nav-text" href="#projects">Projects</a>
+          </li>
+          <li class="header__nav-item">
+            <a class="header__nav-text" href="#experience">Experience</a>
+          </li>
+          <li class="header__nav-item">
+            <a class="header__nav-text" href="#skills">Skills</a>
+          </li>
+          <li class="header__nav-item">
+            <a class="header__nav-text" href="#contact">Contact</a>
+          </li>
+        </ul>
       </nav>
 
-      <a class="button button-outline header-cv" href="files/Eduard_Ekzarkho_CV.pdf" download>
-        Download CV <span aria-hidden="true">↓</span>
-      </a>
+      <a class="header__btn" href="#">Download CV ↓</a>
     </div>
   </header>
 
   <main>
     <!-- Hero -->
-    <section class="hero-section" id="home">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <p class="eyebrow">HELLO, I'M</p>
-          <h1>Eduard<br><span>Ekzarkho</span></h1>
-          <h2>Junior Full-Stack Developer</h2>
-          <p class="hero-description">
-            I build modern web experiences with clean code, thoughtful UX
-            and a problem-solving mindset.
-          </p>
-
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects">View My Projects <span aria-hidden="true">↗</span></a>
-            <a class="button button-outline" href="#contact">Contact Me</a>
-          </div>
-
-          <div class="availability">
-            <span class="availability-item"><i class="status-dot"></i>Open to remote opportunities</span>
-            <span class="availability-item"><i class="status-dot blue-dot"></i>International teams</span>
-          </div>
-        </div>
-
-        <div class="hero-visual">
-  <div class="portrait-frame">
-    <img
-      src="./images/favicon/Ночная атмосфера рабочего места разработчика (1).png"
-      alt="Portrait of Eduard Ekzarkho"
-      class="hero-photo"
-    >
+<section class="hero" id="home">
+  <div class="container hero__container">
+    <div class="hero__content">
+      <p class="hero__content-subtitle">HELLO, I'M</p>
+      <h1 class="hero__content-title">Eduard <span class="hero__content-title-second">Ekzarkho</span></h1>
+      <p class="hero__content-role">Junior Full-Stack Developer</p>
+      <p class="hero__content-text">I build modern web experiences with clean code,
+      thoughtful UX and a problem-solving mindset.</p>
+    <div class="hero__buttons">
+      <a class="hero__btn hero__btn-primary" href="#projects">View My Projects ↗</a>
+      <a class="hero__btn hero__btn-outline" href="#contact">Contact Me</a>
+    </div>
+      <ul class="hero__status-list">
+        <li class="hero__status-item">Open to remote opportunities</li>
+        <li class="hero__status-item">International teams</li>
+      </ul>
+    </div>
+    <div class="hero__img-box">
+      <img class="hero__img" src="./images/favicon/hero-workspace.png" alt="Eduard Ekzarkho">
+    </div>
   </div>
-</div>
-      </div>
-    </section>
+</section>
 
     <!-- About -->
     <section class="section" id="about">
