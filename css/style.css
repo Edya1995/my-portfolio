@@ -594,7 +594,7 @@ color: var(--color-text-muted);
 color: var(--color-accent);
 }
 
-/* ==================== FOOTER ==================== */
+/* =================================================== FOOTER =================================================== */
 .footer {
 background-color: var(--color-header-footer);
 border-top: 1px solid var(--color-border);
@@ -698,4 +698,75 @@ border-color: var(--color-accent);
 font-size: 14px;
 font-weight: 500;
 color: var(--color-accent);
+}
+
+/* ===============================================  TABLET   ==================================================== */
+@media (max-width: 1024px) {
+.hero__container,
+.about__container {
+flex-direction: column;
+gap: 40px;
+}
+.hero__content,
+.about__content,
+.about__cards {
+max-width: 100%;
+}
+.skills__cards {
+grid-template-columns: repeat(2, 1fr);
+}
+.projects__cards {
+grid-template-columns: repeat(2, 1fr);
+}
+}
+
+/* ==================================================  MOBILE  ================================================== */
+@media (max-width: 640px) {
+:root {
+--section-space: 52px;
+}
+.header__nav-list {
+display: none;
+}
+.hero__content-title {
+font-size: 42px;
+}
+.hero__content-role {
+font-size: 20px;
+}
+.about__title,
+.skills__title,
+.projects__title,
+.experience__title {
+font-size: 28px;
+}
+.hero__buttons,
+.hero__status-list {
+flex-direction: column;
+align-items: stretch;
+}
+.hero__btn {
+text-align: center;
+}
+.about__cards,
+.skills__cards,
+.projects__cards {
+grid-template-columns: 1fr;
+}
+
+.contact__box {
+padding: 36px 24px;
+}
+.contact__title {
+font-size: 28px;
+}
+.contact__actions,
+.footer__container {
+flex-direction: column;
+align-items: flex-start;
+gap: 20px;
+}
+.footer__container {
+padding: 24px 20px;
+}
 }
