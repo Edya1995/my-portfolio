@@ -116,110 +116,97 @@
   </div>
     </section>
 
-    <!-- Skills / Tech Stack -->
-    <section class="section section-bordered" id="skills">
-      <div class="container">
-        <p class="section-label">02 / TECHNOLOGIES</p>
-        <h2 class="section-title">Tech Stack</h2>
-        <p class="section-intro">Technologies I work with or am currently learning.</p>
+    <!-- Skills -->
+    <section class="skills" id="skills">
+      <div class="container skills__container">
+        <div class="skills__content">
+          <p class="skills__subtitle">TECHNOLOGIES</p>
+          <h2 class="skills__title">Tech Stack</h2>
+          <p class="skills__text">Technologies I work with or am currently learning.</p>
+        </div>
 
-        <div class="tech-grid">
-          <article class="tech-card">
-            <h3>Frontend</h3>
-            <div class="tag-list">
-              <span class="tag">HTML5</span>
-              <span class="tag">CSS3</span>
-              <span class="tag">JavaScript</span>
-              <span class="tag">React*</span>
+      <div class="skills__cards">
+
+        <div class="skills__card">
+            <h3 class="skills__card-title">Frontend</h3>
+            <div class="skills__tags">
+              <span class="skills__tag">HTML5</span>
+              <span class="skills__tag">CSS3</span>
+              <span class="skills__tag">JavaScript</span>
+              <span class="skills__tag">React</span>
             </div>
-            <p class="card-footnote">*Mark as learning if applicable</p>
-          </article>
+          </div>
 
-          <article class="tech-card">
-            <h3>Backend</h3>
-            <div class="tag-list">
-              <span class="tag">Node.js*</span>
-              <span class="tag">Express*</span>
-              <span class="tag">REST APIs*</span>
+        <div class="skills__card">
+            <h3 class="skills__card-title">Backend</h3>
+            <div class="skills__tags">
+              <span class="skills__tag">Node.js</span>
+              <span class="skills__tag">Express</span>
+              <span class="skills__tag">REST APIs</span>
             </div>
-            <p class="card-footnote">Add as your skills develop</p>
-          </article>
+          </div>
 
-          <article class="tech-card">
-            <h3>Tools</h3>
-            <div class="tag-list">
-              <span class="tag">Git</span>
-              <span class="tag">GitHub</span>
-              <span class="tag">VS Code</span>
-              <span class="tag">Figma</span>
+        <div class="skills__card">
+            <h3 class="skills__card-title">Tools</h3>
+            <div class="skills__tags">
+              <span class="skills__tag">Git</span>
+              <span class="skills__tag">GitHub</span>
+              <span class="skills__tag">VS Code</span>
+              <span class="skills__tag">Figma</span>
             </div>
-          </article>
-
-          <article class="tech-card learning-card">
-            <h3>Currently Learning</h3>
-            <p>React · TypeScript · Backend</p>
-            <p>Update this list as your skills grow.</p>
-            <strong>Keep the portfolio accurate.</strong>
-          </article>
+          </div>
+        
+          <div class="skills__card skills__card--accent">
+            <h3 class="skills__card-title">Currently Learning</h3>
+            <p class="skills__card-list">React · TypeScript · Backend</p>
+            <p class="skills__card-desc">Update this list as your skills grow.</p>
+            <p class="skills__card-note skills__card-note--accent">Keep the portfolio accurate.</p>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Projects -->
-    <section class="section section-bordered" id="projects">
-      <div class="container">
-        <p class="section-label">03 / SELECTED WORK</p>
-        <h2 class="section-title">Featured Projects</h2>
-        <p class="section-intro">A growing collection of practical work and experiments.</p>
+    <section class="projects" id="projects">
+  <div class="container projects__container">
 
-        <div class="projects-grid">
-          <article class="project-card">
-            <div class="project-preview preview-portfolio">
-              <div class="mini-browser">
-                <span></span><span></span><span></span>
-                <div class="mini-line"></div><div class="mini-line short"></div><div class="mini-button"></div>
-              </div>
-            </div>
-            <div class="project-content">
-              <h3>Personal Portfolio</h3>
-              <a href="https://edya1995.github.io/my-portfolio/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-link">
-                View Live Project ↗
-              </a>
-              <p>A personal website to showcase my skills, projects and professional journey.</p>
-              <div class="project-stack">HTML · CSS · JavaScript</div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-preview preview-dashboard">
-              <div class="dashboard-ui">
-                <div class="dashboard-bar"></div>
-                <div class="dashboard-panels"><i></i><i></i><i></i></div>
-              </div>
-            </div>
-            <div class="project-content">
-              <h3>Project Two</h3>
-              <p>Replace this placeholder with a real project once it is built and published.</p>
-              <div class="project-stack">Tech stack to be confirmed</div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-preview preview-analytics">
-              <div class="analytics-mark">⌁</div>
-            </div>
-            <div class="project-content">
-              <h3>Project Three</h3>
-              <p>A place for another project that demonstrates practical problem-solving.</p>
-              <div class="project-stack">Tech stack to be confirmed</div>
-            </div>
-          </article>
+    <div class="projects__content">
+      <p class="projects__subtitle">SELECTED WORK</p>
+      <h2 class="projects__title">Featured Projects</h2>
+      <p class="projects__text">A growing collection of practical work and experiments.</p>
+    </div>
+    <div class="projects__cards">
+      <a class="projects__card" href="https://edya1995.github.io/my-portfolio/" target="_blank">
+        <div class="projects__card-preview">
+          <img class="projects__card-img" src="./images/favicon/portfolio-ee.jpg" alt="Personal Portfolio preview">
         </div>
-      </div>
-    </section>
+        <h3 class="projects__card-title">Personal Portfolio</h3>
+        <p class="projects__card-text">A personal website to showcase my skills, projects and professional journey.
+        </p>
+        <p class="projects__card-stack">HTML · CSS · JavaScript</p>
+      </a>
+      <a class="projects__card" href="https://svitlanapro.github.io/project-stitch03/" target="_blank">
+        <div class="projects__card-preview">
+          <img class="projects__card-img" src="./images/favicon/project-stich.jpg" alt="Stitch Custom Clothing logo">
+        </div>
+        <h3 class="projects__card-title">Stitch — Custom Clothing Brand</h3>
+        <p class="projects__card-text">
+          Collaborative team landing page for a custom streetwear brand. Built responsive sections using clean HTML, CSS and Git workflow.</p>
+        <p class="projects__card-stack">HTML · CSS · Git · Team Project</p>
+      </a>
+      <a class="projects__card" href="#">
+        <div class="projects__card-preview">
+          <img class="projects__card-img" src="./images/project-3.png" alt="Project Three preview">
+        </div>
+        <h3 class="projects__card-title">Project Three</h3>
+        <p class="projects__card-text">
+          A place for another project that demonstrates practical problem-solving.
+        </p>
+        <p class="projects__card-stack">Tech stack to be confirmed</p>
+      </a>
+    </div>
+  </div>
+</section>
 
     <!-- Experience -->
     <section class="section section-bordered" id="experience">
